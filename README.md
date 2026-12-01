@@ -9,6 +9,6 @@ Sitio estático en HTML con Bootstrap 5 (cargado desde CDN). Publicado en Vercel
 
 ## Pendientes antes de publicar la versión final
 
-- Reemplazar los textos entre corchetes: nombre de la comunidad, precios, porcentajes del reparto, contacto y ubicación.
+- Los datos (nombre, precios, contacto, familias) son ficticios: reemplazar por los reales.
 - Poner el número de WhatsApp en la variable `WHATSAPP` al final de `index.html`.
 - Cambiar la foto de la familia por una real.
