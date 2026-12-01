@@ -1,0 +1,12 @@
+:root{--verde:#1f4d3a;--oscuro:#16231c;--gris:#5b6660;--mostaza:#e2c35c;--bs-body-font-family:'Manrope',system-ui,sans-serif;--bs-body-color:#1b2620}
+.cab{background:var(--oscuro)}
+.marca{color:#fff;text-decoration:none;font-weight:800}
+.marca img{width:48px;height:48px}
+.volver{color:var(--mostaza);text-decoration:none;font-weight:700;font-size:14px}
+.legal{max-width:760px}
+.legal h1{font-weight:800;font-size:clamp(30px,4vw,42px);color:var(--verde)}
+.legal h2{font-weight:800;font-size:20px;margin-top:2rem;color:var(--verde)}
+.legal .fecha{color:var(--gris);font-size:14px}
+.legal p,.legal li{color:#33403a;line-height:1.7}
+footer{background:#0f1913;color:#b9c4bd;font-size:14px}
+footer a{color:#fff}

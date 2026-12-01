@@ -111,6 +111,9 @@ h1,h2,h3,.h1,.h2,.h3{font-weight:800;line-height:1.12;text-wrap:balance}
 .reservar .form-label{font-size:13px;font-weight:700}
 
 footer{background:#0f1913;color:#b9c4bd;font-size:14px}
+.pie a{color:#dfe7e2;text-decoration:none}.pie a:hover{color:var(--mostaza)}
+.pie-t{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#fff;margin-bottom:12px}
+.pie li{padding:3px 0}.pie-borde{border-color:#2a3a31!important}
 
 @media (max-width:991.98px){.sec{padding:70px 0}.hero-cuerpo{padding-top:50px;padding-bottom:50px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -326,10 +329,31 @@ footer{background:#0f1913;color:#b9c4bd;font-size:14px}
 
 </main>
 
-<footer class="py-4">
-  <div class="container d-flex flex-wrap gap-3 justify-content-between align-items-center">
-    <a class="marca d-inline-flex align-items-center gap-2" href="#inicio"><img src="img/logo.png" alt="">Cerro Azul</a>
-    <span>Santa María de Dota, San José, Costa Rica · © 2026</span>
+<footer class="pie pt-5 pb-4">
+  <div class="container">
+    <div class="row g-4 pb-4">
+      <div class="col-md-5">
+        <a class="marca d-inline-flex align-items-center gap-2 mb-2" href="#inicio"><img src="img/logo.png" alt="">Cerro Azul</a>
+        <p class="mb-0">Asociación de Turismo Rural Cerro Azul<br>3&nbsp;km al este de la iglesia de Santa María de Dota, San José</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <h3 class="pie-t">Contacto</h3>
+        <p class="mb-1">+506 8800 0000</p>
+        <p class="mb-0">reservas@cerroazul.cr</p>
+      </div>
+      <div class="col-6 col-md-4">
+        <h3 class="pie-t">Síguenos</h3>
+        <ul class="list-unstyled mb-0">
+          <li><a href="#" aria-label="Facebook de Cerro Azul (enlace de ejemplo)">Facebook · /CerroAzulDota</a></li>
+          <li><a href="#" aria-label="Instagram de Cerro Azul (enlace de ejemplo)">Instagram · @cerroazul.dota</a></li>
+          <li><a href="#" aria-label="TikTok de Cerro Azul (enlace de ejemplo)">TikTok · @cerroazul.cr</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="d-flex flex-wrap gap-3 justify-content-between border-top pt-3 pie-borde">
+      <span>© 2026 Asociación de Turismo Rural Cerro Azul</span>
+      <span><a href="privacidad.html">Aviso de privacidad</a> · <a href="terminos.html">Términos y condiciones</a></span>
+    </div>
   </div>
 </footer>
 
