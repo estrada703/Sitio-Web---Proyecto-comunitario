@@ -5,268 +5,111 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cerro Azul | Turismo rural en Dota, Costa Rica</title>
 <meta name="description" content="Hospedaje en casas de familia, tours de café y caminatas en el bosque nuboso de Santa María de Dota, Costa Rica.">
-<meta property="og:title" content="Cerro Azul | Turismo rural en Dota">
-<meta property="og:description" content="Hospedaje en casas de familia, tours de café y caminatas en el bosque nuboso de Dota.">
-<meta property="og:image" content="img/hero.jpg">
+<link rel="canonical" href="https://sitioweb-ten.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CR">
+<meta property="og:site_name" content="Cerro Azul">
+<meta property="og:title" content="Cerro Azul | Turismo rural en Dota, Costa Rica">
+<meta property="og:description" content="Hospedaje en casas de familia, tours de café y caminatas en el bosque nuboso de Santa María de Dota, Costa Rica.">
+<meta property="og:url" content="https://sitioweb-ten.vercel.app/">
+<meta property="og:image" content="https://sitioweb-ten.vercel.app/img/hero.jpg">
+<meta name="theme-color" content="#16231c">
 <link rel="icon" href="img/logo.png">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
-<style>
-:root{
-  --verde:#1f4d3a;     /* borde del logo */
-  --azul:#3b6f8a;      /* fondo del logo */
-  --salvia:#4f7259;
-  --oscuro:#16231c;
-  --gris:#5b6660;
-  --mostaza:#e2c35c;
-  --bs-body-font-family:'Manrope',system-ui,sans-serif;
-  --bs-body-color:#1b2620;
-  --bs-link-color-rgb:31,77,58;
-}
-html{scroll-behavior:smooth}
-h1,h2,h3,.h1,.h2,.h3{font-weight:800;line-height:1.12;text-wrap:balance}
-.eyebrow{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin-bottom:14px}
-.titulo{font-size:clamp(30px,4vw,44px)}
-.text-gris{color:var(--gris)}
-.text-mostaza{color:var(--mostaza)}
-.sec{padding:100px 0}
-:focus-visible{outline:3px solid var(--mostaza);outline-offset:3px}
-
-/* botones */
-.btn-tr{border-radius:0;padding:13px 26px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
-.btn-mostaza{background:var(--mostaza);color:var(--oscuro);border:1px solid var(--mostaza)}
-.btn-mostaza:hover,.btn-mostaza:focus{background:#ecd27a;border-color:#ecd27a;color:var(--oscuro)}
-.btn-claro{border:1px solid rgba(255,255,255,.75);color:#fff}
-.btn-claro:hover{background:#fff;color:var(--oscuro)}
-.btn-linea{border:1px solid #c9cfcb;color:#1b2620}
-.btn-linea:hover{background:var(--verde);border-color:var(--verde);color:#fff}
-
-/* hero */
-.hero{position:relative;color:#fff;background:var(--oscuro) url(img/hero.jpg) center/cover no-repeat}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,15,.62),rgba(10,20,15,.42) 45%,rgba(10,20,15,.72))}
-.hero>*{position:relative}
-.topbar{font-size:13px;font-weight:500}
-.topbar a{color:#fff;text-decoration:none}
-.topbar svg{width:18px;height:18px}
-.marca{font-weight:800;font-size:17px;color:#fff;text-decoration:none}
-.marca img{width:46px;height:46px}
-.hero .navbar{--bs-navbar-color:#fff;--bs-navbar-hover-color:var(--mostaza);--bs-navbar-active-color:var(--mostaza)}
-.hero .nav-link{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding-left:15px!important;padding-right:15px!important}
-.hero .navbar-toggler{border-color:rgba(255,255,255,.6)}
-.hero .navbar-toggler-icon{filter:invert(1)}
-.hero h1{font-size:clamp(40px,6.2vw,72px);max-width:640px}
-.hero-cuerpo{padding-top:100px;padding-bottom:180px}
-.hero-cuerpo p{max-width:520px;color:#e9efe9;font-size:18px}
-.tarjeta-hero{background:var(--oscuro);color:#fff;box-shadow:0 18px 40px rgba(0,0,0,.25)}
-.tarjeta-hero p{color:#c8d1cb;font-size:14px}
-.tarjeta-hero img{aspect-ratio:4/3;object-fit:cover}
-@media (min-width:992px){
-  .tarjeta-pos{position:absolute;left:0;right:0;bottom:0;transform:translateY(38%);z-index:2}
-}
-
-/* nosotros */
-.nosotros{background-color:var(--salvia);color:#fff;
-  background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
-  background-size:22px 22px}
-@media (min-width:992px){.nosotros{padding-top:170px}}
-.nosotros p{color:#e6eee8}
-.cifra b{display:block;font-size:clamp(30px,8vw,44px);line-height:1;color:var(--mostaza);font-weight:800}
-.cifra span{display:block;margin-top:8px;font-size:13px;line-height:1.35;color:#e6eee8}
-.cita{font-size:20px;font-weight:700;font-style:italic;color:#fff!important}
-.collage img{width:100%;object-fit:cover}
-.ratio-1{aspect-ratio:1/1}
-.ratio-alto{aspect-ratio:3/5;height:100%}
-
-/* experiencias */
-.card-exp{border:0;border-radius:0;background:transparent;padding-bottom:70px;position:relative}
-.card-exp img{border-radius:0;aspect-ratio:4/3.6;object-fit:cover}
-.card-exp .card-body{position:absolute;left:24px;right:0;bottom:0;background:#fff;padding:22px 24px 20px;box-shadow:0 10px 30px rgba(20,35,28,.08)}
-.card-exp h3{font-size:20px}
-.card-exp p{font-size:14px;color:var(--gris)}
-.precio{font-size:13px;font-weight:700;color:var(--azul)!important}
-.mas{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--verde)}
-.mas:hover{color:var(--azul)}
-
-/* reparto */
-.reparto{background:var(--oscuro);color:#fff}
-.reparto p{color:#c8d1cb}
-.reparto .list-group-item{background:transparent;color:#fff;border-color:#33433a;border-left:0;border-right:0;padding:22px 0}
-.reparto b{font-size:36px;color:var(--mostaza);min-width:110px;font-weight:800}
-
-/* familias */
-.marco{position:relative;z-index:0}
-.marco::before{content:"";position:absolute;inset:24px -24px -24px 24px;border:2px solid var(--mostaza);z-index:-1}
-.marco img{aspect-ratio:4/3;object-fit:cover}
-
-/* reservar */
-.reservar{position:relative;color:#fff;background:var(--oscuro) url(img/atardecer.jpg) center/cover no-repeat}
-.reservar::before{content:"";position:absolute;inset:0;background:rgba(14,26,20,.74)}
-.reservar>*{position:relative}
-.reservar p{color:#e3ebe5}
-.reservar form{color:#1b2620}
-.reservar .form-control{border-radius:0;min-height:46px;border-color:#b9c2bd}
-.reservar .form-control:focus{border-color:var(--verde);box-shadow:0 0 0 .2rem rgba(31,77,58,.2)}
-.reservar .form-label{font-size:13px;font-weight:700}
-
-footer{background:#0f1913;color:#b9c4bd;font-size:14px}
-.pie a{color:#dfe7e2;text-decoration:none}.pie a:hover{color:var(--mostaza)}
-.pie-t{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#fff;margin-bottom:12px}
-.pie li{padding:3px 0}.pie-borde{border-color:#2a3a31!important}
-
-@media (max-width:991.98px){.sec{padding:70px 0}.hero-cuerpo{padding-top:50px;padding-bottom:50px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link href="css/estilos.css" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LodgingBusiness", "name": "Cerro Azul · Turismo rural comunitario", "description": "Hospedaje en casas de familia, tours de café y caminatas en el bosque nuboso de Santa María de Dota.", "url": "https://sitioweb-ten.vercel.app/", "image": "https://sitioweb-ten.vercel.app/img/hero.jpg", "telephone": "+506 8800 0000", "email": "reservas@cerroazul.cr", "priceRange": "$15 - $135", "address": {"@type": "PostalAddress", "streetAddress": "3 km al este de la iglesia", "addressLocality": "Santa María de Dota", "addressRegion": "San José", "addressCountry": "CR"}}</script>
 </head>
 <body>
-
-<!-- ================= HERO ================= -->
-<header class="hero" id="inicio">
-  <div class="container topbar pt-3">
-    <div class="row align-items-center g-2 text-center">
-      <div class="col-lg-4 text-lg-start order-2 order-lg-1">
-        <a href="#reservar" class="d-inline-flex align-items-center gap-2">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-          reservas@cerroazul.cr
-        </a>
-      </div>
-      <div class="col-lg-4 order-1 order-lg-2">
-        <a class="marca d-inline-flex align-items-center gap-2" href="#inicio"><img src="img/logo.png" alt="Logo de Cerro Azul">Cerro Azul</a>
-      </div>
-      <div class="col-lg-4 text-lg-end order-3">
-        <a href="#reservar" class="d-inline-flex align-items-center gap-2">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
-          +506 8800 0000
-        </a>
-      </div>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<nav class="navbar navbar-expand-lg sitio-nav sobre" aria-label="Principal">
+  <div class="container py-2">
+    <a class="marca d-inline-flex align-items-center gap-2" href="index.html"><img src="img/logo.png" alt="" width="52" height="52">Cerro Azul</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="menu">
+      <ul class="navbar-nav align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="tours.html">Tours y hospedaje</a></li>
+          <li class="nav-item"><a class="nav-link" href="familias.html">Familias</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="tu-visita.html">Tu visita</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0"><a class="btn btn-tr btn-mostaza" href="reservar.html">Reservar</a></li>
+      </ul>
     </div>
   </div>
-
-  <nav class="navbar navbar-expand-lg" aria-label="Principal">
-    <div class="container justify-content-center">
-      <button class="navbar-toggler my-2" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse justify-content-center" id="menu">
-        <ul class="navbar-nav text-center">
-          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#inicio">Inicio</a></li>
-          <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
-          <li class="nav-item"><a class="nav-link" href="#experiencias">Tours y hospedaje</a></li>
-          <li class="nav-item"><a class="nav-link" href="#familias">Familias</a></li>
-          <li class="nav-item"><a class="nav-link" href="#reservar">Reservar</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
+</nav>
+<header class="hero" id="contenido">
   <div class="container hero-cuerpo">
     <p class="eyebrow text-mostaza">Santa María de Dota · San José, Costa Rica</p>
     <h1 class="mb-4">Hospedaje rural y tours de café en Dota</h1>
     <p class="mb-4 pb-2">Cabañas con familias locales, desayuno típico incluido y caminatas por el bosque nuboso, a 1 h 30 min de San José.</p>
     <div class="d-flex flex-wrap gap-3">
-      <a class="btn btn-tr btn-mostaza" href="#reservar">Reservar ahora</a>
-      <a class="btn btn-tr btn-claro" href="#experiencias">Ver precios</a>
+      <a class="btn btn-tr btn-mostaza" href="reservar.html">Reservar ahora</a>
+      <a class="btn btn-tr btn-claro" href="tours.html">Ver precios</a>
     </div>
   </div>
-
   <div class="tarjeta-pos pb-5 pb-lg-0">
-    <div class="container">
-      <div class="row justify-content-end">
-        <div class="col-lg-7 col-xl-6">
-          <div class="tarjeta-hero p-4">
-            <div class="row g-3 align-items-center">
-              <div class="col-12 col-sm-5">
-                <h3 class="h4 mb-2">Noche + desayuno</h3>
-                <p class="mb-0">Desde <strong class="text-white">$45 por persona</strong>. Café de la finca incluido.</p>
-              </div>
-              <div class="col-6 col-sm"><img class="img-fluid w-100" src="img/hospedaje.jpg" alt="Habitación de la cabaña"></div>
-              <div class="col-6 col-sm"><img class="img-fluid w-100" src="img/cocina.jpg" alt="Desayuno típico"></div>
-            </div>
-          </div>
+    <div class="container"><div class="row justify-content-end"><div class="col-lg-7 col-xl-6">
+      <div class="tarjeta-hero p-4"><div class="row g-3 align-items-center">
+        <div class="col-12 col-sm-5">
+          <p class="h4 mb-2">Noche + desayuno</p>
+          <p class="mb-0">Desde <strong class="text-white">$45 por persona</strong>. Café de la finca incluido.</p>
         </div>
-      </div>
-    </div>
+        <div class="col-6 col-sm"><img class="img-fluid w-100" src="img/hospedaje.webp" alt="Habitación de la cabaña" width="1400" height="1050"></div>
+        <div class="col-6 col-sm"><img class="img-fluid w-100" src="img/cocina.webp" alt="Desayuno típico" width="1400" height="1050"></div>
+      </div></div>
+    </div></div></div>
   </div>
 </header>
-
 <main>
-
-<!-- ================= NOSOTROS ================= -->
-<section class="nosotros sec pb-0" id="nosotros">
-  <div class="container">
-    <div class="row g-4 g-lg-5">
-      <div class="col-lg-6 pb-lg-5 mb-lg-4">
-        <p class="eyebrow text-mostaza">Nosotros</p>
-        <h2 class="titulo">12 familias de Cerro Azul recibiendo visitantes desde 2018</h2>
-        <p class="my-4" style="max-width:500px">Somos productores de café y hortalizas de Santa María de Dota. Nos organizamos en la Asociación de Turismo Rural Cerro Azul para ofrecer hospedaje y tours, y el 90&nbsp;% de cada pago se queda en la comunidad.</p>
-        <div class="row g-4 mb-4" style="max-width:460px">
-          <div class="col-4 cifra"><b>12</b><span>Familias anfitrionas</span></div>
-          <div class="col-4 cifra"><b>4.9</b><span>Calificación de visitantes</span></div>
-          <div class="col-4 cifra"><b>1.650</b><span>m sobre el nivel del mar</span></div>
-        </div>
-        <a class="btn btn-tr btn-mostaza" href="#reservar">Reservar una visita</a>
+<section class="nosotros con-tarjeta sec pb-0">
+  <div class="container"><div class="row g-4 g-lg-5">
+    <div class="col-lg-6 pb-lg-5 mb-lg-4">
+      <p class="eyebrow text-mostaza">Nosotros</p>
+      <h2 class="titulo">12 familias de Cerro Azul recibiendo visitantes desde 2018</h2>
+      <p class="my-4" style="max-width:500px">Somos productores de café y hortalizas de Santa María de Dota. El 90&nbsp;% de cada pago se queda en la comunidad.</p>
+      <div class="row g-4 mb-4" style="max-width:460px">
+        <div class="col-4 cifra"><b>12</b><span>Familias anfitrionas</span></div>
+        <div class="col-4 cifra"><b>6</b><span>Tours y paquetes</span></div>
+        <div class="col-4 cifra"><b>1.650</b><span>m sobre el nivel del mar</span></div>
       </div>
-      <div class="col-lg-6 collage">
-        <div class="row g-3 h-100">
-          <div class="col-6 d-flex flex-column gap-3">
-            <img class="ratio-1" src="img/familia.jpg" alt="Familia anfitriona frente a su casa" loading="lazy">
-            <img class="ratio-1" src="img/porche.jpg" alt="Porche de una de las cabañas" loading="lazy">
-          </div>
-          <div class="col-6">
-            <img class="ratio-alto" src="img/comunidad.jpg" alt="Vista del pueblo de Cerro Azul" loading="lazy">
-          </div>
-        </div>
-      </div>
+      <a class="btn btn-tr btn-mostaza" href="nosotros.html">Conocer la comunidad</a>
     </div>
-  </div>
+    <div class="col-lg-6 collage"><div class="row g-3 h-100">
+      <div class="col-6 d-flex flex-column gap-3"><img class="ratio-1" src="img/familia.webp" alt="Familia anfitriona frente a su casa" width="1400" height="1050" loading="lazy" decoding="async"><img class="ratio-1" src="img/porche.webp" alt="Porche de una de las cabañas" width="1400" height="788" loading="lazy" decoding="async"></div>
+      <div class="col-6"><img class="ratio-alto" src="img/comunidad.webp" alt="Vista del pueblo de Cerro Azul" width="1400" height="788" loading="lazy" decoding="async"></div>
+    </div></div>
+  </div></div>
 </section>
-
-<!-- ================= EXPERIENCIAS ================= -->
-<section class="sec" id="experiencias">
+<section class="sec">
   <div class="container">
     <div class="row align-items-end g-4 mb-5">
-      <div class="col-lg-6">
-        <p class="eyebrow text-gris">Tours y hospedaje</p>
-        <h2 class="titulo mb-0">Precios por persona</h2>
-      </div>
-      <div class="col-lg-6">
-        <p class="text-gris mb-3" style="max-width:440px">Grupos de 2 a 12 personas. Niños menores de 6 años no pagan. Combo de 2 tours con 10&nbsp;% de descuento.</p>
-        <a class="btn btn-tr btn-linea" href="#reservar">Consultar disponibilidad</a>
-      </div>
+      <div class="col-lg-6"><p class="eyebrow text-gris">Tours y hospedaje</p><h2 class="titulo mb-0">Lo más reservado</h2></div>
+      <div class="col-lg-6 text-lg-end"><a class="btn btn-tr btn-linea" href="tours.html">Ver todos los precios</a></div>
     </div>
-
     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
       <div class="col"><article class="card card-exp">
-        <img class="card-img-top" src="img/hospedaje.jpg" alt="Habitación de madera con vista a las montañas" loading="lazy">
-        <div class="card-body"><h3 class="mb-2">Hospedaje en cabaña</h3><p class="mb-2">Habitación privada, baño con agua caliente y desayuno típico.</p><p class="precio mb-2">$45 por noche</p><a class="mas" href="#reservar">Reservar →</a></div>
+        <img class="card-img-top" src="img/hospedaje.webp" alt="Habitación de madera con vista a las montañas" width="1400" height="1050" loading="lazy" decoding="async">
+        <div class="card-body"><h3 class="h5 mb-2">Hospedaje en cabaña</h3><p class="mb-2">Habitación privada, baño con agua caliente y desayuno típico.</p><p class="precio mb-2">$45 por noche</p><a class="mas" href="reservar.html?tour=Hospedaje+en+cabaña">Reservar hospedaje en cabaña →</a></div>
       </article></div>
       <div class="col"><article class="card card-exp">
-        <img class="card-img-top" src="img/finca.jpg" alt="Cosecha de café en la finca" loading="lazy">
-        <div class="card-body"><h3 class="mb-2">Tour de café</h3><p class="mb-2">Cosecha, beneficiado y tostado artesanal. Incluye 250&nbsp;g de café.</p><p class="precio mb-2">$28 · 3 horas</p><a class="mas" href="#reservar">Reservar →</a></div>
+        <img class="card-img-top" src="img/finca.webp" alt="Cosecha de café en la finca" width="1400" height="1050" loading="lazy" decoding="async">
+        <div class="card-body"><h3 class="h5 mb-2">Tour de café</h3><p class="mb-2">Cosecha, beneficiado y tostado artesanal. Incluye 250&nbsp;g de café.</p><p class="precio mb-2">$28 · 3 horas</p><a class="mas" href="reservar.html?tour=Tour+de+café">Reservar tour de café →</a></div>
       </article></div>
       <div class="col"><article class="card card-exp">
-        <img class="card-img-top" src="img/cocina.jpg" alt="Comida típica junto al fogón" loading="lazy">
-        <div class="card-body"><h3 class="mb-2">Clase de cocina típica</h3><p class="mb-2">Tortillas, gallo pinto y almuerzo en fogón de leña.</p><p class="precio mb-2">$32 · 2.5 horas</p><a class="mas" href="#reservar">Reservar →</a></div>
-      </article></div>
-      <div class="col"><article class="card card-exp">
-        <img class="card-img-top" src="img/caminata.jpg" alt="Caminata por el bosque nuboso" loading="lazy">
-        <div class="card-body"><h3 class="mb-2">Caminata al bosque nuboso</h3><p class="mb-2">Sendero de 6&nbsp;km con guía local y observación de quetzales.</p><p class="precio mb-2">$22 · 3 horas</p><a class="mas" href="#reservar">Reservar →</a></div>
-      </article></div>
-      <div class="col"><article class="card card-exp">
-        <img class="card-img-top" src="img/atardecer.jpg" alt="Cabaña al atardecer" loading="lazy">
-        <div class="card-body"><h3 class="mb-2">Mirador al atardecer</h3><p class="mb-2">Subida al mirador del cerro con café y pan casero.</p><p class="precio mb-2">$15 · 1.5 horas</p><a class="mas" href="#reservar">Reservar →</a></div>
-      </article></div>
-      <div class="col"><article class="card card-exp">
-        <img class="card-img-top" src="img/comunidad.jpg" alt="Camino entre las casas del pueblo" loading="lazy">
-        <div class="card-body"><h3 class="mb-2">Paquete fin de semana</h3><p class="mb-2">2 noches, desayunos, tour de café y caminata guiada.</p><p class="precio mb-2">$135 por persona</p><a class="mas" href="#reservar">Reservar →</a></div>
+        <img class="card-img-top" src="img/cocina.webp" alt="Comida típica junto al fogón" width="1400" height="1050" loading="lazy" decoding="async">
+        <div class="card-body"><h3 class="h5 mb-2">Clase de cocina típica</h3><p class="mb-2">Tortillas, gallo pinto y almuerzo en fogón de leña.</p><p class="precio mb-2">$32 · 2,5 horas</p><a class="mas" href="reservar.html?tour=Clase+de+cocina+típica">Reservar clase de cocina típica →</a></div>
       </article></div>
     </div>
   </div>
 </section>
-
-<!-- ================= REPARTO ================= -->
-<section class="reparto sec" id="reparto">
+<section class="reparto sec">
   <div class="container">
     <div class="row g-4 g-lg-5 align-items-center">
       <div class="col-lg-5">
@@ -283,66 +126,37 @@ footer{background:#0f1913;color:#b9c4bd;font-size:14px}
     </div>
   </div>
 </section>
-
-<!-- ================= FAMILIAS ================= -->
-<section class="sec" id="familias">
-  <div class="container">
-    <div class="row g-4 g-lg-5 align-items-center">
-      <div class="col-lg-6"><div class="marco me-4 mb-4"><img class="img-fluid w-100" src="img/familia.jpg" alt="Familia Mora Solís" loading="lazy"></div></div>
-      <div class="col-lg-6">
-        <p class="eyebrow text-gris">Familias anfitrionas</p>
-        <h2 class="titulo mb-3">Familia Mora Solís</h2>
-        <p class="text-gris">Andrés y Lucía cultivan café en Cerro Azul desde hace tres generaciones. Reciben huéspedes en su cabaña de dos habitaciones y dan el tour de café en su propia finca.</p>
-        <p class="text-gris mb-4">Cabaña para 4 personas · Desayuno incluido · Parqueo</p>
-        <a class="btn btn-tr btn-linea" href="#reservar">Reservar su cabaña</a>
-      </div>
-    </div>
+<section class="llamada sec">
+  <div class="container text-center">
+    <h2 class="titulo">¿Listo para visitarnos?</h2>
+    <p class="mx-auto my-3" style="max-width:520px">Reservá con un adelanto del 30&nbsp;%. Respondemos en menos de 24 horas.</p>
+    <a class="btn btn-tr btn-mostaza" href="reservar.html">Reservar ahora</a>
   </div>
 </section>
-
-<!-- ================= RESERVAR ================= -->
-<section class="reservar sec" id="reservar">
-  <div class="container">
-    <div class="row g-4 g-lg-5">
-      <div class="col-lg-5">
-        <h2 class="titulo">Reservá tu visita</h2>
-        <p class="mt-3">Respondemos en menos de 24 horas.</p>
-        <p class="mb-1"><strong class="text-white">WhatsApp:</strong> +506 8800 0000</p>
-        <p class="mb-1"><strong class="text-white">Correo:</strong> reservas@cerroazul.cr</p>
-        <p><strong class="text-white">Dirección:</strong> 3&nbsp;km al este de la iglesia de Santa María de Dota, San José</p>
-      </div>
-      <div class="col-lg-7">
-        <form id="form" class="bg-white p-4 p-md-5" novalidate>
-          <div class="mb-3"><label class="form-label" for="nombre">Nombre</label><input class="form-control" id="nombre" name="nombre" type="text" autocomplete="name"></div>
-          <div class="row g-3 mb-3">
-            <div class="col-sm-6"><label class="form-label" for="fecha">Fecha de llegada</label><input class="form-control" id="fecha" name="fecha" type="date"></div>
-            <div class="col-sm-6"><label class="form-label" for="personas">Personas</label><input class="form-control" id="personas" name="personas" type="number" min="1"></div>
-          </div>
-          <div class="mb-4"><label class="form-label" for="mensaje">Tour o paquete</label><textarea class="form-control" id="mensaje" name="mensaje" rows="3"></textarea></div>
-          <button class="btn btn-tr btn-mostaza w-100" type="submit">Enviar por WhatsApp</button>
-          <p class="small text-gris mt-3 mb-0" id="aviso" role="status"></p>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-
 </main>
-
 <footer class="pie pt-5 pb-4">
   <div class="container">
     <div class="row g-4 pb-4">
-      <div class="col-md-5">
-        <a class="marca d-inline-flex align-items-center gap-2 mb-2" href="#inicio"><img src="img/logo.png" alt="">Cerro Azul</a>
+      <div class="col-md-4">
+        <a class="marca d-inline-flex align-items-center gap-2 mb-2" href="index.html"><img src="img/logo.png" alt="" width="52" height="52">Cerro Azul</a>
         <p class="mb-0">Asociación de Turismo Rural Cerro Azul<br>3&nbsp;km al este de la iglesia de Santa María de Dota, San José</p>
       </div>
       <div class="col-6 col-md-3">
-        <h3 class="pie-t">Contacto</h3>
+        <p class="pie-t">Sitio</p>
+        <ul class="list-unstyled mb-0">
+          <li><a href="tours.html">Tours y hospedaje</a></li>
+          <li><a href="familias.html">Familias</a></li>
+          <li><a href="tu-visita.html">Cómo llegar</a></li>
+          <li><a href="reservar.html">Reservar</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <p class="pie-t">Contacto</p>
         <p class="mb-1">+506 8800 0000</p>
         <p class="mb-0">reservas@cerroazul.cr</p>
       </div>
-      <div class="col-6 col-md-4">
-        <h3 class="pie-t">Síguenos</h3>
+      <div class="col-md-3">
+        <p class="pie-t">Síguenos</p>
         <ul class="list-unstyled mb-0">
           <li><a href="#" aria-label="Facebook de Cerro Azul (enlace de ejemplo)">Facebook · /CerroAzulDota</a></li>
           <li><a href="#" aria-label="Instagram de Cerro Azul (enlace de ejemplo)">Instagram · @cerroazul.dota</a></li>
@@ -356,32 +170,6 @@ footer{background:#0f1913;color:#b9c4bd;font-size:14px}
     </div>
   </div>
 </footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script>
-/* Número de WhatsApp en formato internacional, sin signos. Ejemplo Costa Rica: 50688887777 */
-var WHATSAPP = "";
-
-document.getElementById("form").addEventListener("submit", function (e) {
-  e.preventDefault();
-  var f = e.target, aviso = document.getElementById("aviso");
-  if (!f.nombre.value.trim()) { aviso.textContent = "Escribí tu nombre para continuar."; f.nombre.focus(); return; }
-  if (!WHATSAPP) { aviso.textContent = "El número de WhatsApp todavía no está configurado."; return; }
-  var t = "Hola, soy " + f.nombre.value.trim() +
-    (f.fecha.value ? ". Quisiera llegar el " + f.fecha.value : "") +
-    (f.personas.value ? " con " + f.personas.value + " persona(s)" : "") +
-    (f.mensaje.value.trim() ? ". Me interesa: " + f.mensaje.value.trim() : "") + ".";
-  window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(t), "_blank", "noopener");
-  aviso.textContent = "";
-});
-
-/* Cierra el menú móvil al elegir una sección */
-document.querySelectorAll("#menu .nav-link").forEach(function (a) {
-  a.addEventListener("click", function () {
-    var m = document.getElementById("menu");
-    if (m.classList.contains("show")) bootstrap.Collapse.getOrCreateInstance(m).hide();
-  });
-});
-</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sitioweb-ten.vercel.app/sitemap.xml
