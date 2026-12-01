@@ -1,6 +1,6 @@
 # Sitio web: Turismo Rural Comunitario
 
-Sitio estático (HTML y CSS, sin dependencias). Publicado en Vercel como `sitioweb`.
+Sitio estático en HTML con Bootstrap 5 (cargado desde CDN). Publicado en Vercel como `sitioweb`.
 
 ## Estructura
 
