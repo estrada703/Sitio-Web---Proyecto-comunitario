@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turismo Rural Comunitario</title>
+<meta name="description" content="Hospedaje, comida casera y experiencias de campo con familias de la comunidad. Lo que pagás se queda aquí.">
+<meta property="og:title" content="Turismo Rural Comunitario">
+<meta property="og:description" content="Hospedaje, comida casera y experiencias de campo con familias de la comunidad.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --verde:#1f4d3a;      /* borde del logo */
+  --azul:#3b6f8a;       /* fondo del logo */
+  --tinta:#14261d;
+  --fondo:#f3f6f1;
+  --suave:#e3ebe2;
+  --linea:#d3ddd4;
+  --acento:#f0a64a;     /* cálido, tomado del atardecer */
+  --display:'Bricolage Grotesque',system-ui,sans-serif;
+  --texto:'Source Sans 3',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--texto);font-size:18px;line-height:1.55;color:var(--tinta);background:var(--fondo)}
+img{max-width:100%;display:block}
+a{color:var(--verde)}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--acento);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:rgba(243,246,241,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linea)}
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;padding-top:10px;padding-bottom:10px}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--verde);font-family:var(--display);font-weight:800;font-size:20px}
+.marca img{width:52px;height:52px}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px 22px;margin:0;padding:0}
+nav a{display:inline-block;padding:10px 0;color:var(--tinta);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--azul)}
+
+/* botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 28px;border-radius:999px;font-weight:700;font-size:18px;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn-acento{background:var(--acento);color:var(--tinta)}
+.btn-acento:hover{background:#f7b865;color:var(--tinta)}
+.btn-borde{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-borde:hover{background:rgba(255,255,255,.12);color:#fff}
+
+/* hero */
+.hero{position:relative;color:#fff;background:var(--verde) url(img/hero.jpg) center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,38,28,.82) 0%,rgba(15,38,28,.55) 55%,rgba(15,38,28,.15) 100%)}
+.hero .wrap{position:relative;padding-top:110px;padding-bottom:120px}
+.eyebrow{font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:14px;color:var(--acento);margin:0 0 16px}
+.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.05;font-weight:800;max-width:720px}
+.hero p.lead{font-size:20px;max-width:560px;margin:20px 0 32px;color:#eef4ee}
+.hero .acciones{display:flex;flex-wrap:wrap;gap:16px}
+
+/* secciones */
+section{padding:84px 0}
+.titulo{font-size:clamp(30px,4.2vw,42px);line-height:1.1;font-weight:800;color:var(--verde)}
+.intro{max-width:620px;color:#3c5446;margin:12px 0 0}
+
+/* experiencias */
+.grid-exp{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px;margin-top:40px}
+.card{background:#fff;border:1px solid var(--linea);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card div{padding:22px 24px 26px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:22px;color:var(--verde)}
+.card p{margin:0;color:#3c5446}
+.card .dato{font-weight:700;color:var(--azul);font-size:16px}
+
+/* franja */
+.franja{position:relative;padding:0;min-height:340px;display:flex;align-items:center;color:#fff;background:var(--azul) url(img/porche.jpg) center/cover no-repeat}
+.franja::before{content:"";position:absolute;inset:0;background:rgba(20,38,29,.55)}
+.franja .wrap{position:relative;padding-top:72px;padding-bottom:72px}
+.franja p{font-family:var(--display);font-weight:800;font-size:clamp(28px,4vw,44px);line-height:1.15;max-width:760px;margin:0;text-wrap:balance}
+
+/* impacto */
+.impacto{background:var(--tinta);color:#f3f6f1}
+.impacto .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px;align-items:center}
+.impacto .titulo{color:#fff}
+.impacto .intro{color:#c9d8cd}
+.reparto{display:flex;flex-direction:column;gap:20px}
+.fila{display:flex;gap:20px;align-items:baseline;padding-bottom:18px;border-bottom:1px solid #3c5446}
+.fila:last-child{border:0;padding:0}
+.fila b{font-family:var(--display);font-weight:800;font-size:34px;color:var(--acento);min-width:96px}
+.foto-comunidad{border-radius:20px;overflow:hidden}
+.foto-comunidad img{width:100%;aspect-ratio:16/10;object-fit:cover}
+
+/* familias */
+.familia{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px;align-items:center}
+.familia img{border-radius:24px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.familia h3{font-size:28px;color:var(--verde);margin:6px 0 10px}
+.familia p{color:#3c5446;margin:0 0 14px}
+
+/* reservar */
+.reservar{position:relative;background:var(--verde) url(img/atardecer.jpg) center/cover no-repeat;color:#fff}
+.reservar::before{content:"";position:absolute;inset:0;background:rgba(15,38,28,.72)}
+.reservar .wrap{position:relative}
+.reservar .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px;align-items:start}
+.reservar .titulo{color:#fff}
+.reservar .intro{color:#e3ebe2}
+form{background:#fff;color:var(--tinta);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:16px}
+.campo{display:flex;flex-direction:column;gap:6px;flex:1 1 140px;min-width:0}
+.fila-campos{display:flex;flex-wrap:wrap;gap:16px}
+label{font-weight:600}
+input,textarea{font:inherit;padding:12px 14px;border:1px solid #8aa192;border-radius:10px;min-height:46px;width:100%}
+.nota{font-size:15px;color:#3c5446;margin:0}
+
+footer{background:var(--tinta);color:#c9d8cd;padding:32px 0;font-size:16px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
+footer img{width:44px;height:44px;display:inline-block;vertical-align:middle;margin-right:10px}
+
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:640px){section{padding:60px 0}.hero .wrap{padding-top:70px;padding-bottom:80px}form{padding:24px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="marca" href="#inicio"><img src="img/logo.png" alt="Logo: cabaña de madera con montañas"><span>[NOMBRE DE LA COMUNIDAD]</span></a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="#experiencias">Experiencias</a></li>
+        <li><a href="#impacto">Cómo se reparte</a></li>
+        <li><a href="#familias">Familias</a></li>
+        <li><a href="#reservar">Reservar</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <p class="eyebrow">Turismo rural comunitario · Costa Rica</p>
+    <h1>Hospédate con las familias que cuidan este territorio</h1>
+    <p class="lead">Dormí en casas locales, comé lo que se cosecha aquí y aprendé oficios del campo. Lo que pagás se queda en la comunidad.</p>
+    <div class="acciones">
+      <a class="btn btn-acento" href="#reservar">Reservar una experiencia</a>
+      <a class="btn btn-borde" href="#experiencias">Ver experiencias</a>
+    </div>
+  </div>
+</section>
+
+<section id="experiencias">
+  <div class="wrap">
+    <h2 class="titulo">Experiencias con quienes viven aquí</h2>
+    <p class="intro">Cada actividad la guía una familia o grupo de la comunidad. [Ajustá textos, duraciones y precios.]</p>
+    <div class="grid-exp">
+      <article class="card">
+        <img src="img/hospedaje.jpg" alt="Habitación de madera con cama y ventana con vista a las montañas" loading="lazy">
+        <div><h3>Hospedaje en casa de familia</h3><p>Habitaciones sencillas y desayuno casero con la familia anfitriona.</p><span class="dato">[Precio por noche]</span></div>
+      </article>
+      <article class="card">
+        <img src="img/finca.jpg" alt="Persona cosechando café en una finca de montaña" loading="lazy">
+        <div><h3>Finca y cosecha</h3><p>Recorrido por los cultivos y cosecha de temporada junto a quienes los trabajan.</p><span class="dato">[Duración y precio]</span></div>
+      </article>
+      <article class="card">
+        <img src="img/cocina.jpg" alt="Mesa rústica con comida casera junto a un fogón de leña" loading="lazy">
+        <div><h3>Cocina tradicional</h3><p>Aprendé recetas locales y comé lo que preparaste, junto al fogón.</p><span class="dato">[Duración y precio]</span></div>
+      </article>
+      <article class="card">
+        <img src="img/caminata.jpg" alt="Grupo caminando por un sendero de bosque nuboso" loading="lazy">
+        <div><h3>Caminatas con guía local</h3><p>Senderos, miradores y bosque nuboso con guías de la propia comunidad.</p><span class="dato">[Duración y precio]</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="franja" aria-label="Lema">
+  <div class="wrap"><p>Cada visita deja algo en la comunidad.</p></div>
+</section>
+
+<section id="impacto" class="impacto">
+  <div class="wrap cols">
+    <div>
+      <h2 class="titulo">Cómo se reparte lo que pagás</h2>
+      <p class="intro">Transparencia desde el primer día. [Definí los porcentajes reales con la asociación o cooperativa antes de publicar.]</p>
+      <div class="reparto" style="margin-top:32px">
+        <div class="fila"><b>[__] %</b><span>A la familia o persona que te recibe</span></div>
+        <div class="fila"><b>[__] %</b><span>Al fondo comunitario: caminos, agua y proyectos de la comunidad</span></div>
+        <div class="fila"><b>[__] %</b><span>A la gestión del sitio, las reservas y el mantenimiento</span></div>
+      </div>
+    </div>
+    <div class="foto-comunidad"><img src="img/comunidad.jpg" alt="Casas rurales entre montañas con neblina" loading="lazy"></div>
+  </div>
+</section>
+
+<section id="familias">
+  <div class="wrap familia">
+    <img src="img/familia.jpg" alt="Familia anfitriona frente a su casa de madera" loading="lazy">
+    <div>
+      <h2 class="titulo">Las familias que te reciben</h2>
+      <h3>[Nombre de la familia]</h3>
+      <p>[Quiénes son, qué ofrecen y desde cuándo viven aquí.]</p>
+      <p>Cada familia decide cómo recibirte, qué cocina y qué te enseña. Así la visita es un encuentro y no un servicio.</p>
+    </div>
+  </div>
+</section>
+
+<section id="reservar" class="reservar">
+  <div class="wrap cols">
+    <div>
+      <h2 class="titulo">Reservá tu visita</h2>
+      <p class="intro">Contanos fechas y cuántas personas son. Te respondemos para confirmar disponibilidad con la familia anfitriona.</p>
+      <p class="intro">WhatsApp: [+506 0000 0000]<br>Correo: [correo@comunidad.cr]</p>
+    </div>
+    <form id="form" novalidate>
+      <div class="campo"><label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text" autocomplete="name"></div>
+      <div class="fila-campos">
+        <div class="campo"><label for="fecha">Fecha de llegada</label><input id="fecha" name="fecha" type="date"></div>
+        <div class="campo"><label for="personas">Personas</label><input id="personas" name="personas" type="number" min="1"></div>
+      </div>
+      <div class="campo"><label for="mensaje">Experiencia que te interesa</label><textarea id="mensaje" name="mensaje" rows="3"></textarea></div>
+      <button class="btn btn-acento" type="submit">Enviar por WhatsApp</button>
+      <p class="nota" id="aviso" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><img src="img/logo.png" alt="">[NOMBRE DE LA COMUNIDAD] · Turismo rural comunitario</div>
+    <div>[Cantón, Provincia, Costa Rica]</div>
+  </div>
+</footer>
+
+<script>
+/* Número de WhatsApp en formato internacional, sin signos. Ejemplo Costa Rica: 50688887777 */
+var WHATSAPP = "";
+
+document.getElementById("form").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var f = e.target, aviso = document.getElementById("aviso");
+  if (!f.nombre.value.trim()) { aviso.textContent = "Escribí tu nombre para continuar."; f.nombre.focus(); return; }
+  if (!WHATSAPP) { aviso.textContent = "El número de WhatsApp todavía no está configurado."; return; }
+  var t = "Hola, soy " + f.nombre.value.trim() +
+    (f.fecha.value ? ". Quisiera llegar el " + f.fecha.value : "") +
+    (f.personas.value ? " con " + f.personas.value + " persona(s)" : "") +
+    (f.mensaje.value.trim() ? ". Me interesa: " + f.mensaje.value.trim() : "") + ".";
+  window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(t), "_blank", "noopener");
+  aviso.textContent = "";
+});
+</script>
+</body>
+</html>
